@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Itamar
 
-<!--
-**baitamar/baitamar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a technology and data manager based in Tel Aviv. I turn messy information needs into databases and workflows that people actually use.
 
-Here are some ideas to get you started:
+**What I've worked on**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Took a bespoke documentation database from first requirements to launch as its product manager, then led it in-house for over four years
+- Headed the technology department of an international non-profit
+- Automated workflows with Python, from bulk metadata correction to replacing distressing thumbnails with content warnings that protect staff
+- Trained as a Data Protection Officer, and assisted university research into privacy practices in non-profits
+
+The systems I worked on professionally are confidential, so what you'll find here are my own projects.
+
+**Get in touch:** [LinkedIn](https://www.linkedin.com/in/itamar-barak-88a13bb3/)
