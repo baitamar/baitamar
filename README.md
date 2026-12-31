@@ -11,4 +11,8 @@ I'm a technology and data manager based in Tel Aviv. I turn messy information ne
 
 The systems I worked on professionally are confidential, so what you'll find here are my own projects.
 
+**Projects**
+
+- [Two-pass assembler](https://github.com/baitamar/two-pass-assembler): an assembler written from scratch in C, with macros and two passes
+
 **Get in touch:** [LinkedIn](https://www.linkedin.com/in/itamar-barak-88a13bb3/)
